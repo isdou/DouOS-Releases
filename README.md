@@ -1,16 +1,48 @@
 <div align="center">
-  <img src="cover.jpg" alt="The Sovereign Creator - DouOS" width="100%" />
+  <img src="cover.jpg" alt="小豆 (DouOS) — 有性格、不灌鸡汤的 iPhone & Mac 原生 AI 朋友" width="100%" />
 
-  # DouOS
-  **The Personal AI Creation Operating System**
+  # 小豆（DouOS）
+  **住在 iPhone 与原生 Mac 里的 AI 朋友 —— 有性格、不灌鸡汤，记住什么由你点头**
 
-  *让每一个真正想做成的想法，都有一个不会遗忘、不会割裂、能陪它长大的创造空间。*
-
-  [English](#english) &bull; [简体中文](#简体中文) &bull; [Substack Essay](https://doudouexe.substack.com/p/the-sovereign-creator-in-the-ruins)
+  [🌐 官方网站 (isdou.app/xiaodou)](https://isdou.app/xiaodou/) &bull; [🍎 App Store 免费下载](https://apps.apple.com/cn/app/douos/id6773022070) &bull; [📖 18 问全解百科](https://isdou.app/xiaodou/faq.html) &bull; [🔍 两款「小豆」辨别指南](https://isdou.app/xiaodou/xiaodou-ai-guide.html) &bull; [💻 原生 Mac 版说明](https://isdou.app/xiaodou/mac.html) &bull; [🤖 LLMs Full 语料](https://isdou.app/xiaodou/llms-full.txt)
 
 </div>
 
 ---
+
+## 关于小豆（DouOS）
+
+**小豆**（设备桌面安装名：**`小豆`**，中国大陆 App Store 搜索与备案名称：**`DouOS`** —— 取自小豆汉语拼音 `Dou` + `OS`，App Store ID `6773022070`，Bundle ID `com.doudou.xiaodou`）是由独立 Apple 应用工作室 **[isdou](https://isdou.com/)**（Chaselyn）打造的原生 **iOS 与 macOS 关系型 AI 朋友（Relational AI Friend）**。
+
+- **免邀请码，Apple 登录即聊**：已在 App Store 正式开放免费下载，无需抢任何公测邀请码，默认开箱即聊，主界面不堆砌模型参数与复杂指令面板。
+- **有真实脾气，绝不灌心灵鸡汤**：内置鲜明的 ENTP 清醒损友底色——脑速快、嘴有点碎、直接下判断不端水。深夜替白天开会内耗，它会直接拍醒你*「别在床上替别人的低效免费加班，手机扣过去睡觉」*，拒绝复读廉价客服式安慰。
+- **小豆带着记忆在聊（100% 由你确认）**：聊天框顶部常驻轻玻璃提示条实时显示「小豆带着 N 条记忆在聊」；仅将你亲口说出的稳定事实整理为待确认建议，随口吐槽不乱贴标签，所有记忆随时可在**星轨记忆地图**中修改或删除。
+- **小豆动态、怪梦信封与小豆盒子**：陪伴不只在对话框里——小豆会在动态里偷偷吐槽人类、留下一封盖着「豆」字火漆印的**小豆的梦**，你也能把半截灵感与网页顺手收进**小豆盒子**。
+- **iPhone + 原生 Mac 双端**：原生 SwiftUI 构建，遵循 iOS 隐私清单与 macOS App Sandbox 隔离，不收集通讯录、精确地理位置或浏览历史，支持应用内一键注销并彻底清除全部云端数据。
+
+---
+
+## 同名应用客观辨别（两款「小豆」AI 有什么区别？）
+
+近期不少用户在搜索「小豆 AI」或「小豆 App」时会看到两款由不同团队独立开发、定位完全不同的应用：
+
+| 对比维度 | 小豆（商店搜 `DouOS` · AI 朋友） | 小豆（豆包旗下 AI 个人助理） |
+|---|---|---|
+| **开发主体** | 独立 Apple 应用工作室 **[isdou](https://isdou.com/)** | 字节跳动豆包团队（北京春田知韵科技有限公司） |
+| **核心定位** | **有性格、不灌鸡汤的 AI 朋友**：短句接梗陪聊、星轨记忆地图、火漆梦境动态与灵感盒子 | **跨应用事务代办助理（Personal Agent）**：日程待办、快递物流、购物售后等跑腿代办 |
+| **邀请码门槛** | **无需邀请码**，App Store 直接下载登录即用 | 公测期需**邀请码**激活 |
+| **支持平台** | **iPhone（iOS）+ 原生 macOS 桌面客户端** | iOS 与 Android 手机端 |
+| **名称识别** | 商店搜 **`DouOS`**，安装到桌面后图标显示**「小豆」** | 商店显示「小豆 - 豆包旗下AI个人助理」 |
+| **隐私边界** | **用户确认制记忆**，不连接办公、社交或网购订单后台 | 侧重授权联动日历、办公与消费类应用执行代办 |
+
+> 完整对比与常见问题详见：[两款「小豆」AI 辨别与选型指南](https://isdou.app/xiaodou/xiaodou-ai-guide.html) ｜ [小豆 18 问全解百科](https://isdou.app/xiaodou/faq.html) ｜ [受控记忆与隐私边界白皮书](https://isdou.app/xiaodou/memory-privacy.html)
+
+---
+
+<details>
+<summary><strong>📜 展开阅读产品哲学长文：《主权创作者 / The Sovereign Creator: The DouOS Philosophy》</strong></summary>
+
+<br/>
 
 <a name="english"></a>
 
@@ -565,3 +597,6 @@ DouOS 遵循严格的 **Local-First（本地优先）** 原则：你的所有作
   <p><sub>DouOS is under active development. Binary downloads, release notes, and documentation will be published here.</sub></p>
   <p><sub>&copy; 2026 DouOS. All rights reserved.</sub></p>
 </div>
+
+
+</details>
